@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Quiz Game</title>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+  <!-- START SCREEN -->
+  <div id="start-screen" class="screen active">
+    <h1>Welcome to the Quiz Game!</h1>
+    <button id="start-btn" class="btn">Start Quiz</button>
+  </div>
+
+  <!-- QUIZ SCREEN -->
+  <div id="quiz-screen" class="screen">
+    <div class="quiz-header">
+      <div>
+        Question <span class="current-question">1</span> of <span id="total-questions"></span>
+      </div>
+      <div>
+        Score: <span id="score" aria-live="polite">0</span>/<span id="max-score"></span>
+      </div>
+    </div>
+
+    <div class="progress-container">
+      <div id="progress" class="progress-bar"></div>
+    </div>
+
+    <h2 id="question-text"></h2>
+    <div id="answers-container"></div>
+  </div>
+
+  <!-- RESULT SCREEN -->
+  <div id="result-screen" class="screen">
+    <h2>Quiz Complete!</h2>
+    <p>Your Score: <span id="initial-score"></span>/<span id="max-score">5</span></p>
+    <div id="result-message" aria-live="polite"></div>
+    <button id="restart-btn" class="btn">Restart Quiz</button>
+  </div>
+
+  <!-- Our JS code -->
+  <script src="index.js"></script>
+</body>
+</html>
